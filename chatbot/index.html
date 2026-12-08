@@ -39,7 +39,8 @@
     const { url } = await r.json();
     if (!/^(https:\/\/|http:\/\/127\.0\.0\.1)/.test(url)) throw new Error("no url");
     open.href = url; open.hidden = false;
-    frame.src = url; frame.hidden = false; msg.hidden = true;
+    msg.textContent = "Opening the chatbot…";
+    location.replace(url);
   } catch (e) {
     msg.innerHTML = 'The demo server is offline right now. Please try again later, or contact Team 9 (COMP4083).';
   }
