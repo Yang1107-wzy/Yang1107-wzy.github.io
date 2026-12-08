@@ -37,7 +37,7 @@
   try {
     const r = await fetch("endpoint.json?t=" + Date.now(), { cache: "no-store" });
     const { url } = await r.json();
-    if (!/^https:\/\//.test(url)) throw new Error("no url");
+    if (!/^(https:\/\/|http:\/\/127\.0\.0\.1)/.test(url)) throw new Error("no url");
     open.href = url; open.hidden = false;
     frame.src = url; frame.hidden = false; msg.hidden = true;
   } catch (e) {
