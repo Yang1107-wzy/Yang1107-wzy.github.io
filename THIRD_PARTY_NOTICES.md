@@ -42,3 +42,20 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
 The academic section layout takes visual inspiration from [Guantao Chen’s personal homepage](https://www.chenguantao.com/). Its code, personal copy and photographs are not copied.
+
+
+## Graduate admissions
+
+The universities retain their respective marks and letter designs. The public gallery uses official institutional marks for identification. Four marks were obtained from the letterheads. The remaining marks came from university websites. The admission documents are personal copies with sensitive fields permanently removed.
+
+- [NTU](https://www.ntu.edu.sg/)
+- [CITYU](https://www.cityu.edu.hk/ciro/cityu-brand/)
+- [CITYU-DG](https://www.cityu-dg.edu.cn/zh/home.html)
+- [ANU](https://www.anu.edu.au/)
+- [BIRMINGHAM](https://www.birmingham.ac.uk/)
+- [SOUTHAMPTON](https://www.southampton.ac.uk/)
+- [EDINBURGH](https://apps.business-school.ed.ac.uk/pl/patterns/02-basics-images-logos/02-basics-images-logos.rendered.html)
+- [UNSW](https://www.unsw.edu.au/)
+- [SYDNEY](https://www.sydney.edu.au/)
+- [CUHK](https://www.cuhk.edu.hk/)
+- [BRISTOL](https://www.bristol.ac.uk/)
